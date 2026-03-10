@@ -1,0 +1,7 @@
+{
+  "name": "@getkizo/kizo-auto",
+  "version": "0.0.1",
+  "description": "Kizo sector for repair shops and service centers",
+  "private": true,
+  "workspaces": ["apps/*", "modules/*", "packages/*", "adapters/*"]
+}
